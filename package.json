@@ -1,0 +1,17 @@
+{
+  "name": "asedio-tatooine",
+  "version": "1.0.0",
+  "description": "Asedio en Tatooine: Simulación 3D de combate aéreo, terrestre y tormenta de arena en Three.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.8"
+  }
+}

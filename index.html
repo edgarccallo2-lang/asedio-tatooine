@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asedio en Tatooine — Three.js</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <div id="hud">
+      <div class="hud-title">Asedio en Tatooine</div>
+      <div class="hud-row">
+        <span class="hud-label">Cámara:</span>
+        <span id="hud-camera">1 — General</span>
+      </div>
+      <div class="hud-row">
+        <span class="hud-label">Enfoque:</span>
+        <span id="hud-focus">Escena completa</span>
+      </div>
+      <div class="hud-row">
+        <span class="hud-label">Hora:</span>
+        <span id="hud-time">17:12 — Día</span>
+      </div>
+      <div class="hud-row hud-stats" id="hud-damage">Mos Eisley: 0/14 destruidos</div>
+      <div class="hud-row hud-stats" id="hud-gpu">GPU: detectando…</div>
+      <div class="hud-row hud-stats" id="hud-perf">Draw calls: — · Triángulos: —</div>
+      <div class="hud-help">
+        <span><kbd>1</kbd>–<kbd>8</kbd> Cámaras</span>
+        <span><kbd>Clic</kbd> Enfocar</span>
+        <span><kbd>F</kbd> Pilotar</span>
+        <span><kbd>N</kbd> Día/noche</span>
+        <span><kbd>P</kbd> Pausa</span>
+        <span><kbd>W</kbd> Wireframe</span>
+      </div>
+    </div>
+
+    <div id="pilot-hud" hidden>
+      <div id="pilot-reticle"></div>
+      <div id="pilot-target"></div>
+      <div class="pilot-panel">
+        <div id="pilot-info"></div>
+        <div class="pilot-keys">
+          <span><kbd>W</kbd> <kbd>S</kbd> Subir / bajar</span>
+          <span><kbd>A</kbd> <kbd>D</kbd> Girar</span>
+          <span><kbd>Mayús</kbd> Turbo</span>
+          <span><kbd>Q</kbd> Freno</span>
+          <span><kbd>Espacio</kbd> Disparar</span>
+          <span><kbd>F</kbd> Salir</span>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
